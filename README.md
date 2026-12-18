@@ -1,10 +1,9 @@
 # Edobingo
 
-Bingo delle frasi tipiche di un amico, con asta a buste chiuse. Pagina statica (GitHub Pages) + Firestore.
+Bingo delle frasi tipiche di un amico. Pagina statica (GitHub Pages) + Firestore.
 
-1. **Setup**: frasi (una per riga), giocatori, crediti a testa, misura cartella, max cartelle per frase. "Blocca" e non si cambia più.
-2. **Asta**: ognuno sceglie il suo nome e distribuisce i crediti sulle frasi. Le puntate più alte vincono per prime; ogni frase va al massimo a K giocatori, ognuno vince al massimo size² frasi. A parità vince chi ha consegnato prima.
-3. **Partita**: "Detta!" quando la dice. Bingo = riga/colonna/diagonale, poi cartella piena. Punti = volte in cui ha detto le tue frasi.
+1. **Setup**: frasi (una per riga), giocatori, misura cartella. "Blocca" e ognuno riceve una cartella pescata a caso dal pool (frasi diverse nella stessa cartella, distribuite in modo equo tra le cartelle).
+2. **Partita**: "Detta!" quando la dice. Bingo = riga/colonna/diagonale, poi cartella piena. Punti = volte in cui ha detto le frasi della tua cartella.
 
 Partite separate: aggiungi `?g=nome` al link.
 
